@@ -1,5 +1,8 @@
 {
   "name": "@realm/js-bindgen",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "@babel/core": "^7.29.6"
+  }
 }
